@@ -1,4 +1,3 @@
-/** Animated magenta gradient blobs that follow the mouse. */
 export function startBackground(canvas) {
   if (!canvas) return;
   const ctx = canvas.getContext('2d');

@@ -20,7 +20,6 @@ class ExportSite extends Command
         File::deleteDirectory($out);
         File::ensureDirectoryExists($out);
 
-        // Links and assets must point at the public URL, not at localhost.
         URL::forceRootUrl(rtrim(config('app.url'), '/'));
         URL::forceScheme(parse_url(config('app.url'), PHP_URL_SCHEME) ?: 'https');
 

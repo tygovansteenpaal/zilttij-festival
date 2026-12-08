@@ -1,4 +1,3 @@
-/** Line-up reel: hover or click an act to show its photo and details. */
 export function initReel(section) {
   if (!section) return;
   const acts = JSON.parse(section.dataset.acts);

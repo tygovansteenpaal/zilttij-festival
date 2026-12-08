@@ -1,10 +1,5 @@
 <?php
 
-/*
-| Zilttij is a fictional festival. Every act, date and price below is
-| invented for this concept site.
-*/
-
 return [
     'name' => 'Zilttij',
     'tagline' => 'Three days of electronic music on the North Sea coast',

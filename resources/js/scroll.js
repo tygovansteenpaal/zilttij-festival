@@ -1,4 +1,3 @@
-/** Scroll effects: staircase, counters and image reveals. */
 export function initScroll() {
   const stairs = document.getElementById('stairs');
   if (stairs) {

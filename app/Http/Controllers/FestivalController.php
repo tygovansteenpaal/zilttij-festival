@@ -17,7 +17,6 @@ class FestivalController extends Controller
             'festival' => config('festival'),
             'headliners' => $headliners,
             'support' => $support,
-            // Same order as the two lists, with public URLs for the reel script.
             'reelActs' => $headliners->concat($support)->map(fn (array $act) => [
                 ...$act,
                 'image' => asset('images/' . $act['image']),
@@ -42,7 +41,6 @@ class FestivalController extends Controller
         ]);
     }
 
-    /** @return Collection<int, array<string, mixed>> */
     private function acts(): Collection
     {
         return collect(config('festival.acts'));
