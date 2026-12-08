@@ -22,6 +22,7 @@ class ExportSite extends Command
 
         // Links and assets must point at the public URL, not at localhost.
         URL::forceRootUrl(rtrim(config('app.url'), '/'));
+        URL::forceScheme(parse_url(config('app.url'), PHP_URL_SCHEME) ?: 'https');
 
         $paths = ['/', ...collect(config('festival.acts'))->map(fn (array $act) => '/lineup/' . $act['slug'])];
 
