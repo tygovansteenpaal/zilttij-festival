@@ -98,7 +98,7 @@
                 </div>
             @endforeach
         </div>
-        <p class="note">Golfslag is not a real festival. These tickets are part of the concept and cannot be bought.</p>
+        <p class="note">Zilttij is not a real festival. These tickets are part of the concept and cannot be bought.</p>
     </section>
 
     <section class="marquee" aria-label="Genres">

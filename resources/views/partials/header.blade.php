@@ -1,6 +1,6 @@
 <header class="site-header">
     <a href="{{ route('home') }}" class="logo">
-        <img src="{{ asset('images/gs-logo.jpg') }}" alt="{{ $festival['name'] }} logo">
+        <img src="{{ asset('images/zt-logo.jpg') }}" alt="{{ $festival['name'] }} logo">
         <span>{{ strtoupper($festival['name']) }}<sup>°</sup><br>FESTIVAL</span>
     </a>
     <nav>

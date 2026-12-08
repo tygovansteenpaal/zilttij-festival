@@ -1,12 +1,12 @@
 <?php
 
 /*
-| Golfslag is a fictional festival. Every act, date and price below is
+| Zilttij is a fictional festival. Every act, date and price below is
 | invented for this concept site.
 */
 
 return [
-    'name' => 'Golfslag',
+    'name' => 'Zilttij',
     'tagline' => 'Three days of electronic music on the North Sea coast',
     'dates' => '20 to 22 August 2027',
     'location' => 'A fictional beach on the Dutch coast',
@@ -62,5 +62,5 @@ return [
         ['name' => 'Weekend + camping', 'price' => 199, 'note' => 'Tent spot in the dunes'],
     ],
 
-    'repo' => 'https://github.com/tygovansteenpaal/golfslag-festival',
+    'repo' => 'https://github.com/tygovansteenpaal/zilttij-festival',
 ];

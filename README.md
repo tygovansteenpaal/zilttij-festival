@@ -1,10 +1,10 @@
-# Golfslag Festival
+# Zilttij Festival
 
-A concept site for **Golfslag**, a fictional three day electronic music festival on the Dutch coast. The festival, the acts, the dates and the ticket prices are all made up.
+A concept site for **Zilttij**, a fictional three day electronic music festival on the Dutch coast. The festival, the acts, the dates and the ticket prices are all made up.
 
-**Live:** https://tygovansteenpaal.github.io/golfslag-festival/
+**Live:** https://tygovansteenpaal.github.io/zilttij-festival/
 
-![Golfslag Festival](public/images/gs-hero.jpg)
+![Zilttij Festival](public/images/gs-hero.jpg)
 
 ## Stack
 

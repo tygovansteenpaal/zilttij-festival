@@ -18,8 +18,8 @@ jobs:
   build:
     runs-on: ubuntu-latest
     env:
-      APP_URL: https://tygovansteenpaal.github.io/golfslag-festival
-      ASSET_URL: https://tygovansteenpaal.github.io/golfslag-festival
+      APP_URL: https://tygovansteenpaal.github.io/zilttij-festival
+      ASSET_URL: https://tygovansteenpaal.github.io/zilttij-festival
     steps:
       - uses: actions/checkout@v4
       - uses: shivammathur/setup-php@v2
